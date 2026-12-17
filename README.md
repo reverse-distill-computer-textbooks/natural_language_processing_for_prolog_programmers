@@ -1,2 +1,3 @@
-# natural_language_processing_for_prolog_programmers
-Independent study guide to Michael A. Covington’s 1994 textbook, with runnable grammar labs.
+# Natural Language Processing for Prolog Programmers • Study guide
+
+Original notes and executable examples for Michael A. Covington’s book. Start with the [reading guide](docs/start.md) or [chapter index](CHAPTERS.md). To use the searchable reader, run `python3 -m http.server 8000` at the repository root and open [localhost:8000](http://localhost:8000).

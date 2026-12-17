@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Frame language as a computational problem",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. From surface patterns to bounded database questions",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Write grammar rules that can execute",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Representing English syntax with phrases",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Using shared features to constrain grammar",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Choosing how to search a grammar",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. From sentences to model checks",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. What goes beyond a single formula",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Recognizing forms and their stems",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "Appendix A. Prolog as a language implementation tool",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Appendix B. Turn stream input into usable tokens",
+    "file": "docs/app-b.md"
+  },
+  {
+    "title": "Sources and scope",
+    "file": "docs/references.md"
+  }
+]
